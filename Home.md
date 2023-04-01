@@ -1,0 +1,2 @@
+Welcome to the temperatures21 wiki!
+The recent unprecedented temperatures have resulted in adders emerging from hibernation up to a month early. Being active in winter brings them into greater contact with humans and dogs, leading to increased disturbance at their hibernation sites at a time when they are particularly vulnerable because they are sluggish and bask in the open.
